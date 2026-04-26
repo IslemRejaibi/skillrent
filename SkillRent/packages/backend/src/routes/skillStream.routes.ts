@@ -1,0 +1,11 @@
+import { Router } from 'express';
+import { authenticate } from '../middleware/auth.middleware';
+import * as ctrl from '../controllers/skillStream.controller';
+const router = Router();
+router.post('/', authenticate, ctrl.startStream);
+router.get('/live', ctrl.getLiveStreams);
+router.get('/:id', ctrl.getStream);
+router.patch('/:id/end', authenticate, ctrl.endStream);
+router.post('/:id/tip', authenticate, ctrl.tipStream);
+router.get('/user/:userId', ctrl.getUserStreams);
+export default router;

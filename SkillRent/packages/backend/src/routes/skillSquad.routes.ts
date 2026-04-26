@@ -1,0 +1,10 @@
+import { Router } from 'express';
+import { authenticate } from '../middleware/auth.middleware';
+import * as ctrl from '../controllers/skillSquad.controller';
+const router = Router();
+router.post('/', authenticate, ctrl.createSquad);
+router.get('/me', authenticate, ctrl.getUserSquads);
+router.get('/:id', authenticate, ctrl.getSquad);
+router.post('/:id/accept', authenticate, ctrl.acceptSquad);
+router.post('/:id/complete', authenticate, ctrl.completeSquad);
+export default router;

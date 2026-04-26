@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: #6C3BFF;
+    --color-primary-hover: #5A2FE0;
+    --color-primary-light: #EDE8FF;
+    --color-accent: #FFD600;
+    --color-accent-hover: #E6C000;
+    --color-success: #00C896;
+    --color-success-light: #E0FBF4;
+    --color-warning: #FF8C42;
+    --color-warning-light: #FFF1E6;
+    --color-danger: #FF4757;
+    --color-danger-light: #FFE8EA;
+    --color-info: #3D8EFF;
+    --color-info-light: #E8F1FF;
+    --color-background: #F8F7FF;
+    --color-surface: #FFFFFF;
+    --color-surface-2: #F1F0FA;
+    --color-surface-3: #E8E6F5;
+    --color-border: #E4E2F5;
+    --color-border-strong: #C8C5E8;
+    --color-text-primary: #1A1730;
+    --color-text-secondary: #6B6890;
+    --color-text-muted: #A09EC0;
+  }
+
+  .dark {
+    --color-background: #0F0E1A;
+    --color-surface: #1A1830;
+    --color-surface-2: #231F3A;
+    --color-surface-3: #2E2A4A;
+    --color-border: #2E2A4A;
+    --color-border-strong: #3D3860;
+    --color-text-primary: #F0EEFF;
+    --color-text-secondary: #9B98C0;
+    --color-text-muted: #6B6890;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    margin: 0;
+    padding: 0;
+  }
+
+  [dir='rtl'] .rtl-flip {
+    transform: scaleX(-1);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-150 hover:bg-primary-hover active:scale-[0.97] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-border bg-surface px-4 py-2.5 text-sm font-medium text-text-primary transition-all duration-150 hover:bg-surface-2 active:scale-[0.97] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 disabled:opacity-50;
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-accent px-4 py-2.5 text-sm font-semibold text-text-primary transition-all duration-150 hover:bg-accent-hover active:scale-[0.97] focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2;
+  }
+
+  .card {
+    @apply rounded-lg bg-surface border border-border shadow-sm transition-all duration-200 hover:shadow-md hover:scale-[1.02];
+  }
+
+  .input {
+    @apply w-full rounded-md border border-border bg-surface px-3 py-2.5 text-sm text-text-primary placeholder:text-text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all duration-150;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-text-secondary mb-1.5;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+
+  .skeleton {
+    @apply animate-pulse rounded-md bg-surface-2;
+  }
+
+  .page-enter {
+    @apply animate-fade-in;
+  }
+}
+
+/* Leaflet overrides */
+.leaflet-container {
+  background: var(--color-surface-2) !important;
+  border-radius: var(--radius-lg);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-border-strong); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-text-muted); }
+
+/* No scrollbar utility */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Smooth scrolling */
+html { scroll-behavior: smooth; }

@@ -1,0 +1,10 @@
+import { Router } from 'express';
+import { authenticate } from '../middleware/auth.middleware';
+import * as ctrl from '../controllers/skillLegacy.controller';
+const router = Router();
+router.get('/programs', ctrl.getPrograms);
+router.post('/programs', authenticate, ctrl.createProgram);
+router.post('/programs/:id/enroll', authenticate, ctrl.enrollInProgram);
+router.patch('/programs/:id/milestone/:milestoneId', authenticate, ctrl.updateMilestone);
+router.get('/me/earnings', authenticate, ctrl.getEarnings);
+export default router;

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <g id="mark">
+    <!-- Background container (app icon safe area) -->
+    <rect width="1024" height="1024" rx="224" fill="#6C3BFF"/>
+
+    <!-- Palm base -->
+    <rect x="312" y="616" width="400" height="88" rx="44" fill="white"/>
+    <!-- Thumb -->
+    <rect x="312" y="472" width="88" height="232" rx="44" fill="white"/>
+    <!-- Index finger -->
+    <rect x="424" y="264" width="88" height="440" rx="44" fill="white"/>
+    <!-- Middle finger (tallest) -->
+    <rect x="536" y="160" width="88" height="544" rx="44" fill="white"/>
+    <!-- Key bow circle -->
+    <circle cx="580" cy="158" r="80" stroke="white" stroke-width="40" fill="none"/>
+    <!-- Ring finger -->
+    <rect x="648" y="288" width="88" height="416" rx="44" fill="white"/>
+
+    <!-- Connection node left -->
+    <circle cx="356" cy="440" r="44" fill="#FFD600"/>
+    <!-- Connection node right -->
+    <circle cx="692" cy="256" r="44" fill="#FFD600"/>
+    <!-- Circuit dashed line -->
+    <path d="M356 440 L356 320 L692 256" stroke="white" stroke-width="24" stroke-dasharray="32 24" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

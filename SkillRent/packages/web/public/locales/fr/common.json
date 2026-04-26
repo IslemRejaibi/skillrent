@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "missions": "Missions",
+    "messages": "Messages",
+    "wallet": "Portefeuille",
+    "profile": "Profil",
+    "settings": "Paramètres",
+    "academy": "Académie",
+    "arena": "Arène",
+    "stream": "Stream",
+    "legacy": "Héritage",
+    "passport": "Passeport",
+    "admin": "Admin"
+  },
+  "search": "Rechercher",
+  "loading": "Chargement...",
+  "save": "Enregistrer",
+  "cancel": "Annuler",
+  "confirm": "Confirmer",
+  "delete": "Supprimer",
+  "edit": "Modifier",
+  "viewAll": "Voir tout",
+  "online": "En ligne",
+  "offline": "Hors ligne",
+  "messages": "Messages",
+  "academy": "Skill Academy",
+  "arena": "Skill Arena"
+}

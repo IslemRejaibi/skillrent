@@ -1,0 +1,27 @@
+{
+  "pulse": {
+    "title": "Skill Pulse",
+    "search": "Search missions...",
+    "prophecyTitle": "Skill Prophecy",
+    "prophecyDesc": "7-day demand forecast for your area"
+  },
+  "detail": {
+    "back": "Back to feed",
+    "postedBy": "Posted by",
+    "accept": "Accept Mission"
+  },
+  "create": {
+    "title": "Post a Mission",
+    "describe": "Describe what you need",
+    "describePlaceholder": "e.g. \"I need someone to fix my kitchen sink, available this afternoon...\"",
+    "aiParse": "AI Auto-fill",
+    "titleLabel": "Mission title",
+    "titlePlaceholder": "Short descriptive title",
+    "category": "Category",
+    "budget": "Budget",
+    "urgency": "Urgency",
+    "squad": "Squad Mission",
+    "squadDesc": "Requires multiple Skillees",
+    "submit": "Post Mission"
+  }
+}

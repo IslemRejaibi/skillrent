@@ -1,0 +1,12 @@
+import { Router } from 'express';
+import { authenticate } from '../middleware/auth.middleware';
+import * as ctrl from '../controllers/skillFuture.controller';
+const router = Router();
+router.get('/', ctrl.getAvailableFutures);
+router.post('/', authenticate, ctrl.createFuture);
+router.get('/me', authenticate, ctrl.getUserFutures);
+router.get('/:id', ctrl.getFuture);
+router.post('/:id/book', authenticate, ctrl.bookFuture);
+router.post('/:id/reschedule', authenticate, ctrl.rescheduleFuture);
+router.post('/:id/cancel', authenticate, ctrl.cancelFuture);
+export default router;

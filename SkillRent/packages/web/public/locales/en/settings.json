@@ -1,0 +1,16 @@
+{
+  "title": "Settings",
+  "appearance": "Appearance",
+  "language": "Language",
+  "account": "Account",
+  "editProfile": "Edit Profile",
+  "security": "Security & Privacy",
+  "devices": "Connected Devices",
+  "notifications": "Notifications",
+  "pushNotif": "Push Notifications",
+  "availability": "Availability",
+  "ghostMode": "Ghost Mode",
+  "ghostDesc": "Disappear from map and search",
+  "operationRadius": "Operation radius",
+  "logout": "Log out"
+}

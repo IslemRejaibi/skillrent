@@ -1,0 +1,10 @@
+{
+  "title": "Skill Wallet",
+  "balance": "Available Balance",
+  "payout": "Withdraw",
+  "skillCoins": "Skill Coins",
+  "timeCoins": "Time Coins",
+  "monthlyGoal": "Monthly goal",
+  "ecoImpact": "Environmental impact",
+  "transactions": "Recent Transactions"
+}

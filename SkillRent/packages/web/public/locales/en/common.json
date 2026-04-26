@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "missions": "Missions",
+    "messages": "Messages",
+    "wallet": "Wallet",
+    "profile": "Profile",
+    "settings": "Settings",
+    "academy": "Academy",
+    "arena": "Arena",
+    "stream": "Stream",
+    "legacy": "Legacy",
+    "passport": "Passport",
+    "admin": "Admin"
+  },
+  "search": "Search",
+  "loading": "Loading...",
+  "save": "Save",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "delete": "Delete",
+  "edit": "Edit",
+  "viewAll": "View All",
+  "online": "Online",
+  "offline": "Offline",
+  "messages": "Messages",
+  "academy": "Skill Academy",
+  "arena": "Skill Arena"
+}
